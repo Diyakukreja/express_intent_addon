@@ -1,0 +1,14 @@
+{
+  "manifestVersion": 1,
+  "id": "livedocs.intent.extractor",
+  "name": "LiveDocs Intent Extractor",
+  "version": "1.0.0",
+  "entryPoint": "index.html",
+  "permissions": ["document.read"],
+  "ui": {
+    "panel": {
+      "width": 320,
+      "height": 420
+    }
+  }
+}
